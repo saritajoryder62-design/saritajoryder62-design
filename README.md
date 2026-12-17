@@ -1,3 +1,5 @@
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Junior+Full+Stack+Developer;Dairy+farmer+turned+software+dev;Building+AI+tools+for+real+businesses" alt="Typing SVG" /></p>
+
 # Kia ora, I'm Sarita-Jo Ryder 👋
 
 **Junior full stack developer · AI software developer · Bay of Plenty, New Zealand**
@@ -46,3 +48,10 @@ I build practical web apps and AI tools for real businesses, including my own. I
 ## Get in touch
 
 Open to junior developer and AI developer roles. The best way to reach me is through the contact details on my GitHub profile.
+
+
+## 📊 GitHub stats
+
+<p align="center"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saritajoryder62-design&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used languages" /></p>
+
+<p align="center"><img src="https://streak-stats.demolab.com?user=saritajoryder62-design&theme=tokyonight&hide_border=true" alt="GitHub streak" /></p>
