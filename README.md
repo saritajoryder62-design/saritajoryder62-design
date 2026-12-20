@@ -15,6 +15,7 @@ I build practical web apps and AI tools for real businesses, including my own. I
 | Project | What it does | Built with |
 |---|---|---|
 | [**Ryder Restore**](https://github.com/saritajoryder62-design/Ryder-Restore-2026) · [live site](https://ryderrestore.vercel.app/) | Booking site for a mobile wood-fired sauna, with Stripe payments and an AI assistant that drafts customer emails for a person to approve. A daily automated check tests bookings and payments. | Next.js, TypeScript, Supabase, Stripe, Claude API, Playwright |
+| [**Real estate lead concierge**](https://github.com/saritajoryder62-design/real-estate-lead-concierge) · [live demo](https://bailey-lead-concierge.streamlit.app) | A multi-agent email workflow that sorts real estate leads, matches buyers to homes and drafts replies. Code fact-checks every draft, then a person approves it. Portfolio demo with made-up clients and listings. | Python, Streamlit, Pydantic, Google Gemini, OpenRouter, Google Sheets |
 | [**Farm assistant hiring page**](https://github.com/saritajoryder62-design/farm-assistant-hiring) | Hiring page for a seasonal dairy farm role. Leslie, an AI chatbot, answers applicants' questions in 7 languages, using only the farm's handbook. | HTML, CSS, JavaScript, Netlify Functions, Claude API, Cloudflare Turnstile |
 | [**Gmail to Xero automation**](https://github.com/saritajoryder62-design/N8n-gmail-xero) | Watches Gmail for bills and creates matching draft bills in Xero, with the attachment. | n8n, Gmail API, Xero API |
 
@@ -43,7 +44,7 @@ I build practical web apps and AI tools for real businesses, including my own. I
 
 **Web & application**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![API Development](https://img.shields.io/badge/API_Development-005571?style=flat-square&logo=postman&logoColor=white) ![Network Security](https://img.shields.io/badge/Network_Security-2E3440?style=flat-square&logo=letsencrypt&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![API Development](https://img.shields.io/badge/API_Development-005571?style=flat-square&logo=postman&logoColor=white)
 
 **Cloud, DevOps & databases**
 
@@ -57,7 +58,7 @@ I build practical web apps and AI tools for real businesses, including my own. I
 
 ## Get in touch
 
-Open to junior developer and AI developer roles. The best way to reach me is through the contact details on my GitHub profile.
+Open to junior developer and AI developer roles. You can reach me on [LinkedIn](https://www.linkedin.com/in/sarita-jo-ryder-3770a0331) or through [my website](https://saritaryder.space/).
 
 
 ## 📊 GitHub stats
