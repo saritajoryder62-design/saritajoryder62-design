@@ -26,7 +26,7 @@ I build practical web apps and AI tools for real businesses, including my own. I
 | Mission | Project | What it does | Built with |
 |---|---|---|---|
 | 1 | [**Car type checker**](https://github.com/saritajoryder62-design/Mission1-level5) · [live demo](https://turners-mission.netlify.app/) | Upload a photo of a car and an Azure Custom Vision model identifies the vehicle type for an insurance quote. | React, Vite, Netlify Functions, Azure Custom Vision |
-| 2 | [**Mission Ready counter**](https://github.com/saritajoryder62-design/Mission-2-Counter) | Live counter of time on the programme, with a light/dark theme and an animated starfield. | HTML, CSS, JavaScript |
+| 2 | **Mission Ready counter** | Live counter of time on the programme, with a light/dark theme and an animated starfield. | HTML, CSS, JavaScript |
 | 3 | [**AI mock interviewer**](https://github.com/saritajoryder62-design/Mission-03-Ai-interviewer) | Team project: an AI interviewer asks seven questions for any job title, accepts spoken answers, then gives a score and feedback. | React, Express, Google Gemini |
 | 4 | [**Insurance policy chatbot**](https://github.com/saritajoryder62-design/Mission-4) | An AI chatbot that asks about your vehicle and recommends an insurance policy. | React, Express, Gemini, Playwright, Docker, GitHub Actions |
 | 5 | [**Auction CLI and search API**](https://github.com/saritajoryder62-design/Mission-05) | A command-line tool that seeds and manages auction data in MongoDB, and an API that searches items by keyword. | Node.js, MongoDB, Mongoose, Express, Commander |
