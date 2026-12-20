@@ -4,8 +4,9 @@
 
 **Junior full stack developer · AI software developer · Bay of Plenty, New Zealand**
 
-I build practical web apps and AI tools for real businesses, including my own. I came to software from dairy farming and running a small business, so I like building things that solve a real problem for the people who'll use them.
+I build practical web apps and AI tools for real businesses, including my own. I came to software after 12+ years in dairy farming and running a small business, so I like building things that solve a real problem for the people who'll use them.
 
+- 💼 **Software Development Intern** (10-week internship, November 2026 to now)
 - 🎓 Completing the **Mission Ready Level 5 Tech Career Accelerator** (Advanced Full Stack Developer)
 - 🔭 Building AI-assisted booking, hiring and automation tools with React, Next.js, Node.js and the Claude and Gemini APIs
 - 🌱 Looking for a junior developer or AI developer role in New Zealand (on-site in the Bay of Plenty, or remote)
@@ -14,9 +15,10 @@ I build practical web apps and AI tools for real businesses, including my own. I
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**Ryder Restore**](https://github.com/saritajoryder62-design/Ryder-Restore-2026) · [live site](https://ryderrestore.vercel.app/) | Booking site for a mobile wood-fired sauna, with Stripe payments and an AI assistant that drafts customer emails for a person to approve. A daily automated check tests bookings and payments. | Next.js, TypeScript, Supabase, Stripe, Claude API, Playwright |
+| [**Ryder Restore**](https://github.com/saritajoryder62-design/Ryder-Restore-2026) · [live demo](https://ryderrestore.vercel.app/demo) | Booking site for a mobile wood-fired sauna, with Stripe payments and an AI assistant that drafts customer emails for a person to approve. A daily automated check tests bookings and payments. | Next.js, TypeScript, Supabase, Stripe, Claude API, Playwright |
 | [**Real estate lead concierge**](https://github.com/saritajoryder62-design/real-estate-lead-concierge) · [live demo](https://bailey-lead-concierge.streamlit.app) | A multi-agent email workflow that sorts real estate leads, matches buyers to homes and drafts replies. Code fact-checks every draft, then a person approves it. Portfolio demo with made-up clients and listings. | Python, Streamlit, Pydantic, Google Gemini, OpenRouter, Google Sheets |
-| [**Farm assistant hiring page**](https://github.com/saritajoryder62-design/farm-assistant-hiring) | Hiring page for a seasonal dairy farm role. Leslie, an AI chatbot, answers applicants' questions in 7 languages, using only the farm's handbook. | HTML, CSS, JavaScript, Netlify Functions, Claude API, Cloudflare Turnstile |
+| [**Farm assistant hiring page**](https://github.com/saritajoryder62-design/farm-assistant-hiring) · [live site](https://sparkling-pixie-7045bf.netlify.app/) | Hiring page for a seasonal dairy farm role. Leslie, an AI chatbot, answers applicants' questions in 7 languages, using only the farm's handbook. | HTML, CSS, JavaScript, Netlify Functions, Claude API, Cloudflare Turnstile |
+| [**Imperial Cuts**](https://github.com/saritajoryder62-design/imperial-cuts) · [live site](https://imperialbarbers.netlify.app/) | Website and online booking for a Te Puke barber shop. The database checks every booking, so two customers cannot book the same chair at the same time. | Next.js, TypeScript, Supabase, Tailwind CSS |
 | [**Gmail to Xero automation**](https://github.com/saritajoryder62-design/N8n-gmail-xero) | Watches Gmail for bills and creates matching draft bills in Xero, with the attachment. | n8n, Gmail API, Xero API |
 
 ## Mission Ready projects
@@ -28,6 +30,7 @@ I build practical web apps and AI tools for real businesses, including my own. I
 | 3 | [**AI mock interviewer**](https://github.com/saritajoryder62-design/Mission-03-Ai-interviewer) | Team project: an AI interviewer asks seven questions for any job title, accepts spoken answers, then gives a score and feedback. | React, Express, Google Gemini |
 | 4 | [**Insurance policy chatbot**](https://github.com/saritajoryder62-design/Mission-4) | An AI chatbot that asks about your vehicle and recommends an insurance policy. | React, Express, Gemini, Playwright, Docker, GitHub Actions |
 | 5 | [**Auction CLI and search API**](https://github.com/saritajoryder62-design/Mission-05) | A command-line tool that seeds and manages auction data in MongoDB, and an API that searches items by keyword. | Node.js, MongoDB, Mongoose, Express, Commander |
+| 5 (phase 2) | [**Z Energy station locator**](https://github.com/saritajoryder62-design/Mission-5-phase-2) · [live demo](https://mission-5-phase-2.vercel.app) | Team project: find nearby fuel stations, filter by services, view fuel prices and compare stations across New Zealand. | React, Vite, Express, MongoDB |
 
 ## How I build with AI
 
@@ -59,10 +62,3 @@ I build practical web apps and AI tools for real businesses, including my own. I
 ## Get in touch
 
 Open to junior developer and AI developer roles. You can reach me on [LinkedIn](https://www.linkedin.com/in/sarita-jo-ryder-3770a0331) or through [my website](https://saritaryder.space/).
-
-
-## 📊 GitHub stats
-
-<p align="center"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saritajoryder62-design&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used languages" /></p>
-
-<p align="center"><img src="https://streak-stats.demolab.com?user=saritajoryder62-design&theme=tokyonight&hide_border=true" alt="GitHub streak" /></p>
