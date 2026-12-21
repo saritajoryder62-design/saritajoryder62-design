@@ -62,3 +62,14 @@ I build practical web apps and AI tools for real businesses, including my own. I
 ## Get in touch
 
 Open to junior developer and AI developer roles. You can reach me on [LinkedIn](https://www.linkedin.com/in/sarita-jo-ryder-3770a0331) or through [my website](https://saritaryder.space/).
+
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saritajoryder62-design&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saritajoryder62-design&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=saritajoryder62-design&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
