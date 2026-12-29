@@ -6,7 +6,7 @@
 
 I build practical web apps and AI tools for real businesses, including my own. I came to software after 12+ years in dairy farming and running a small business, so I like building things that solve a real problem for the people who'll use them.
 
-- 💼 **Software Development Intern** (10-week internship, November 2026 to now)
+- 💼 **Software Development Intern** (10-week internship, 18 January to end of March 2027)
 - 🎓 Completing the **Mission Ready Level 5 Tech Career Accelerator** (Advanced Full Stack Developer)
 - 🔭 Building AI-assisted booking, hiring and automation tools with React, Next.js, Node.js and the Claude and Gemini APIs
 - 🌱 Looking for a junior developer or AI developer role in New Zealand (on-site in the Bay of Plenty, or remote)
